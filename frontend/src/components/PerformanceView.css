@@ -1,0 +1,30 @@
+.performance-view-container {
+  padding: 20px;
+}
+
+.performance-section {
+  margin-bottom: 30px;
+}
+
+.performance-section h4 {
+  font-size: 1.2em;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.results-table th,
+.results-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.results-table th {
+  background-color: #f2f2f2;
+}
